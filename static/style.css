@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #fff8f0, #ffeedd);
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #ff914d, #ff5e62);
+  color: white;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.menu-section {
+  padding: 3rem 2rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.menu-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #ff5e62;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.menu-item {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item h3 {
+  font-size: 1.3rem;
+  color: #444;
+}
+
+.location-section {
+  background: #ffdfc4;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  margin-top: 3rem;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+
+.location-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.location-section p {
+  font-size: 1.1rem;
+  color: #222;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+}
+
+/* Dialogflow Messenger Styling */
+df-messenger {
+  --df-messenger-bot-message: #ffe0cc;
+  --df-messenger-button-titlebar-color: #ff914d;
+  --df-messenger-chat-background-color: #fff8f0;
+  --df-messenger-font-color: #333;
+  --df-messenger-send-icon: #ff914d;
+  --df-messenger-user-message: #ffcc99;
+}
+
+/* Animation */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .menu-item h3 {
+    font-size: 1rem;
+  }
+
+  .menu-section h2 {
+    font-size: 2rem;
+  }
+
+  .location-section h2 {
+    font-size: 1.5rem;
+  }
+}
