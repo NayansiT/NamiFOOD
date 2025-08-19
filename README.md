@@ -90,12 +90,6 @@ pytest tests/
 ![Tracking Order](Screenshots/Tracking%20Order.png)
 
 
-
-Added under static folder
-
-📜 License
-This project is licensed under the MIT License – feel free to use and modify.
-
 👨‍💻 Author
 [Nayansi Ramesh Trikarwar]
 📧 Email: ntrikarwar@gmail.com
